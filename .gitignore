@@ -3,4 +3,23 @@
 
 # Ada Library Information
 *.ali
+
+# Data / archives
 *.csv
+*.zip
+final_files/
+faces_final_files/
+catboost_info/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
